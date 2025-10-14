@@ -8,7 +8,7 @@ class AuthorController extends Controller
 {
     public function index()
     {
-        $authors = Author::getAll();
-        return view('author', ['authors' => $authors]);
+        $authors = Author::all();
+        return view('authors', compact('authors'));
     }
 }
