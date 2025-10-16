@@ -9,12 +9,9 @@ class Author extends Model
 {
     use HasFactory;
 
-    /**
-     * Kolom yang bisa diisi secara mass assignment
-     */
     protected $fillable = [
         'name',
-        'nationality',
-        'birth_year',
+        'photo',
+        'bio'
     ];
 }
